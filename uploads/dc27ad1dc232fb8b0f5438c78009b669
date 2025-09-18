@@ -1,0 +1,10 @@
+Date: 2025-08-01 | Description: Salary Credit | Merchant: CompanyXYZ | Amount: 50000 | Type: income
+Date: 2025-08-03 | Description: Grocery Purchase | Merchant: Big Bazaar | Amount: 2500 | Type: expense
+Date: 2025-08-05 | Description: Electricity Bill | Merchant: PowerDept | Amount: 1800 | Type: expense
+Date: 2025-08-08 | Description: Movie Ticket | Merchant: PVR Cinemas | Amount: 600 | Type: expense
+Date: 2025-08-10 | Description: UPI Transfer to Friend | Merchant: Rahul | Amount: 2000 | Type: transfer
+Date: 2025-08-12 | Description: Online Shopping | Merchant: Amazon | Amount: 4500 | Type: expense
+Date: 2025-08-15 | Description: Freelance Payment | Merchant: Upwork | Amount: 12000 | Type: income
+Date: 2025-08-18 | Description: Restaurant Dinner | Merchant: Dominos | Amount: 1200 | Type: expense
+Date: 2025-08-22 | Description: Mobile Recharge | Merchant: Jio | Amount: 399 | Type: expense
+Date: 2025-08-25 | Description: Interest Credit | Merchant: Bank | Amount: 750 | Type: income
